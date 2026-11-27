@@ -22,7 +22,10 @@ cd site && python3 -m http.server 8000
 ```bash
 git clone https://github.com/taumoutsh/portfolio.git && cd portfolio
 docker network ls                 # repérez le réseau de NPM (souvent npm_default)
-echo "NPM_NETWORK=npm_default" > .env
+cat > .env <<'FIN'
+NPM_NETWORK=npm_default
+CONTACT_EMAIL=vous@exemple.fr
+FIN
 docker compose up -d --build
 curl -I http://127.0.0.1:6101/    # vérification
 ```
@@ -34,6 +37,10 @@ Dans NPM, le **Proxy Host** `tomarea.fr` (et `www.tomarea.fr`) pointe aujourd'hu
 | Forward Hostname / IP | `tomarea` |
 | Forward Port | `6101` |
 | Scheme | `http` |
+
+## Bouton « Contact »
+
+`CONTACT_EMAIL` (fichier `.env`) donne l'adresse du bouton « Contact » du pied de page. Elle n'est jamais écrite dans la page : au démarrage, `docker/40-contact.sh` l'écrit à l'envers et en base64 dans `contact.json`, et `site/app.js` ne la remet en clair qu'au clic, pour ouvrir la messagerie. Sans adresse, le bouton n'apparaît pas. Après un changement de l'adresse : `docker compose up -d` (pas besoin de reconstruire).
 
 ## Modifier
 

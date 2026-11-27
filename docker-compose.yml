@@ -4,6 +4,9 @@ services:
     image: tomarea:latest
     container_name: tomarea
     restart: unless-stopped
+    environment:
+      # adresse du bouton « Contact » du pied de page (vide = bouton masqué)
+      CONTACT_EMAIL: ${CONTACT_EMAIL:-}
     # Nginx Proxy Manager joint le conteneur par son nom : Forward Hostname « tomarea », port 6101.
     expose:
       - "6101"

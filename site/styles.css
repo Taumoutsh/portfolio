@@ -221,6 +221,11 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
   display: flex; align-items: center; justify-content: space-between; gap: 14px 20px;
   color: var(--muted); font-size: 14px;
 }
+.foot-meta { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.contact { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; color: var(--muted); text-decoration: none; font-weight: 500; }
+.contact[hidden] { display: none; }
+.contact svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.contact:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .foot-links { display: flex; gap: 8px; }
 .foot-links a {
   display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px;
@@ -235,7 +240,9 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
   .foot { flex-direction: column; justify-content: center; padding: 24px 16px 28px; gap: 16px; }
   .foot-links { order: -1; width: 100%; }
   .foot-links a { flex: 1; justify-content: center; min-height: 44px; }
+  .foot-meta { justify-content: center; gap: 6px 18px; }
   .foot-copy { font-size: 13px; }
+  .contact { min-height: 44px; font-size: 14px; }
 }
 
 /* ---------- petits écrans ---------- */

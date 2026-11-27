@@ -7,16 +7,16 @@
 <meta name="description" content="L'espace Tomarea : un outil d'analyse des résultats et engagements cyclistes, et un GeoGuessr version jeu vidéo.">
 <meta name="theme-color" content="#f4f3f8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121019" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico?v=10" sizes="48x48">
+<link rel="icon" href="favicon.svg?v=10" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png?v=10" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=10">
+<link rel="manifest" href="manifest.webmanifest?v=10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="styles.css?v=9">
-<script src="theme.js?v=9"></script>
+<link rel="stylesheet" href="styles.css?v=10">
+<script src="theme.js?v=10"></script>
 </head>
 <body>
 <header class="top">
@@ -144,13 +144,18 @@
 </main>
 
 <footer class="foot">
-  <span class="foot-copy">© <span id="year">2026</span> Tomarea</span>
+  <div class="foot-meta">
+    <span class="foot-copy">© <span id="year">2026</span> Tomarea</span>
+    <a class="contact" id="contact" href="#" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Contact
+    </a>
+  </div>
   <nav class="foot-links" aria-label="Les sites">
     <a class="fl-cyc" href="https://cyclisme.tomarea.fr">Cyclisme</a>
     <a class="fl-gs" href="https://gamespotter.tomarea.fr">GameSpotter</a>
   </nav>
 </footer>
 
-<script src="app.js?v=9"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>
