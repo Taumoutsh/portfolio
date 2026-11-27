@@ -1,6 +1,6 @@
-/* Tomarea : une page d'accueil neutre (papier clair ou nuit), et trois grandes cartes
- * qui reprennent chacune l'allure de leur site : Cyclisme (marine, bleu, italique Rebelton),
- * GameSpotter (encre marine, souci, turquoise, Chakra Petch), Listom (lavande, framboise, Bricolage). */
+/* Tomarea : une page d'accueil neutre (papier clair ou nuit), et une grande carte par site
+ * qui reprend l'allure de ce site : Cyclisme (marine, bleu, italique Rebelton),
+ * GameSpotter (encre marine, souci, turquoise, Chakra Petch). */
 
 @font-face {
   font-family: "Rebelton";
@@ -18,7 +18,7 @@
   --card-shadow: 0 1px 2px rgba(23, 21, 31, .06), 0 24px 48px -28px rgba(23, 21, 31, .35);
   --c-cyc: #3b82f6;
   --c-gs: #e3a425;
-  --c-lis: #b8235a;
+  --c-sea: #2aa79f;
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -28,14 +28,14 @@
   :root:not([data-theme="light"]) {
     --bg: #121019; --bg-2: #1a1724; --ink: #eeebf7; --muted: #a29db6; --line: #2c283a;
     --card-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 28px 56px -30px rgba(0, 0, 0, .8);
-    --c-cyc: #60a5fa; --c-gs: #f4b740; --c-lis: #f0679a;
+    --c-cyc: #60a5fa; --c-gs: #f4b740; --c-sea: #4cc9c0;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #121019; --bg-2: #1a1724; --ink: #eeebf7; --muted: #a29db6; --line: #2c283a;
   --card-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 28px 56px -30px rgba(0, 0, 0, .8);
-  --c-cyc: #60a5fa; --c-gs: #f4b740; --c-lis: #f0679a;
+  --c-cyc: #60a5fa; --c-gs: #f4b740; --c-sea: #4cc9c0;
   color-scheme: dark;
 }
 
@@ -47,7 +47,7 @@ body {
   background:
     radial-gradient(700px 380px at 12% -120px, color-mix(in srgb, var(--c-cyc) 16%, transparent), transparent 70%),
     radial-gradient(640px 360px at 55% -160px, color-mix(in srgb, var(--c-gs) 14%, transparent), transparent 70%),
-    radial-gradient(700px 380px at 95% -120px, color-mix(in srgb, var(--c-lis) 14%, transparent), transparent 70%),
+    radial-gradient(700px 380px at 95% -120px, color-mix(in srgb, var(--c-sea) 12%, transparent), transparent 70%),
     var(--bg);
   -webkit-font-smoothing: antialiased;
   padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
@@ -81,12 +81,9 @@ a { color: inherit; }
 /* ---------- accroche ---------- */
 main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 .hero { text-align: center; padding: 64px 0 44px; max-width: 760px; margin: 0 auto; }
-.kicker { margin: 0 0 14px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
 .hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(36px, 7vw, 64px); line-height: 1.02; letter-spacing: -.035em; margin: 0; text-wrap: balance; }
 .hero h1 span { background-repeat: no-repeat; background-size: 100% .16em; background-position: 0 92%; padding: 0 .02em; }
-.u-cyc { background-image: linear-gradient(var(--c-cyc), var(--c-cyc)); }
-.u-gs { background-image: linear-gradient(var(--c-gs), var(--c-gs)); }
-.u-lis { background-image: linear-gradient(var(--c-lis), var(--c-lis)); }
+.u-tom { background-image: linear-gradient(90deg, var(--c-cyc), var(--c-gs)); }
 .lead { margin: 20px auto 0; max-width: 560px; color: var(--muted); font-size: 17px; text-wrap: pretty; }
 
 /* ---------- cartes de projet (structure commune) ---------- */
@@ -205,60 +202,6 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 @keyframes dash { 0%, 24% { opacity: 0; } 34%, 100% { opacity: 1; } }
 .pts { position: absolute; right: 10px; bottom: 8px; font: 700 15px "Chakra Petch", sans-serif; color: var(--g-acc); }
 
-/* =====================================================================
-   Listom : lavande, framboise, Bricolage Grotesque, guirlande de boules
-   ===================================================================== */
-.lis {
-  --lis-bg: #F6F5FA; --lis-surface: #FFFFFF; --lis-sunken: #EEECF5; --lis-ink: #1D1A2B; --lis-mut: #6A6580; --lis-line: #E2DFEC;
-  --lis-acc: #B8235A; --lis-soft: #FAE6EE; --lis-ok: #1C7656; --lis-ok-soft: #DFF2EA; --lis-gold: #D9A43A;
-  --lis-t2: #E7F0FD; --lis-t3: #E6F5EC; --lis-t4: #FFF1DB; --lis-garland: #B3AFC0;
-  background: var(--lis-bg); color: var(--lis-ink); border: 1px solid var(--lis-line);
-}
-:root[data-theme="dark"] .lis {
-  --lis-bg: #1C1928; --lis-surface: #252135; --lis-sunken: #13111B; --lis-ink: #EEEBF7; --lis-mut: #A49FB8; --lis-line: #2F2A40;
-  --lis-acc: #F0679A; --lis-soft: #3B1828; --lis-ok: #52C99C; --lis-ok-soft: #14322A; --lis-gold: #E5B54C;
-  --lis-t2: #1C2840; --lis-t3: #1A3326; --lis-t4: #3A2C14; --lis-garland: #59546A;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .lis {
-    --lis-bg: #1C1928; --lis-surface: #252135; --lis-sunken: #13111B; --lis-ink: #EEEBF7; --lis-mut: #A49FB8; --lis-line: #2F2A40;
-    --lis-acc: #F0679A; --lis-soft: #3B1828; --lis-ok: #52C99C; --lis-ok-soft: #14322A; --lis-gold: #E5B54C;
-    --lis-t2: #1C2840; --lis-t3: #1A3326; --lis-t4: #3A2C14; --lis-garland: #59546A;
-  }
-}
-.lis .body { font-family: "Inter", system-ui, sans-serif; }
-.lis-logo { display: flex; align-items: center; gap: 9px; color: var(--lis-acc); }
-.lis-logo svg { width: 30px; height: 30px; }
-.lis-logo span { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -.02em; color: var(--lis-ink); }
-.lis h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: clamp(32px, 4.4vw, 48px); letter-spacing: -.045em; line-height: 1; }
-.lis h2 em { font-style: normal; color: var(--lis-acc); }
-.lis p { color: var(--lis-mut); }
-.lis .tags li { background: var(--lis-soft); color: var(--lis-acc); }
-.lis .go { color: var(--lis-acc); }
-.lis .art { background: var(--lis-sunken); border-left: 1px solid var(--lis-line); padding-top: 64px; }
-.lis-garland { position: absolute; inset: 0 0 auto 0; height: 70px; }
-.lis-garland svg { width: 100%; height: 60px; display: block; }
-.lis-garland i { position: absolute; width: 18px; height: 18px; border-radius: 50%; top: var(--y); left: var(--x); transform-origin: 50% -20px; animation: swing 3.6s ease-in-out infinite; animation-delay: var(--dl); }
-.lis-garland i::before { content: ""; position: absolute; left: 6px; top: -5px; width: 6px; height: 5px; border-radius: 1px; background: #c8a24b; }
-.lis-garland .b1 { --x: 9%; --y: 24px; --dl: 0s; background: var(--lis-acc); }
-.lis-garland .b2 { --x: 29%; --y: 37px; --dl: .5s; background: var(--lis-gold); }
-.lis-garland .b3 { --x: 51%; --y: 26px; --dl: 1s; background: #2F7D4A; }
-.lis-garland .b4 { --x: 71%; --y: 14px; --dl: 1.5s; background: var(--lis-acc); }
-.lis-garland .b5 { --x: 90%; --y: 13px; --dl: 2s; background: var(--lis-gold); }
-@keyframes swing { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(9deg); } }
-.lis-hero { align-self: center; width: 116px; height: 116px; filter: drop-shadow(0 12px 18px rgba(184, 35, 90, .18)); }
-.lis-hero svg { width: 100%; height: 100%; display: block; }
-.lis-gifts { display: flex; flex-direction: column; gap: 10px; }
-.gift { display: flex; align-items: center; gap: 12px; background: var(--lis-surface); border: 1px solid var(--lis-line); border-radius: 14px; padding: 10px 12px; box-shadow: 0 1px 2px rgba(29, 26, 43, .06), 0 8px 24px -14px rgba(29, 26, 43, .2); }
-.gift .ph { flex: none; width: 44px; height: 44px; border-radius: 10px; background: var(--t); display: grid; place-items: center; font-size: 22px; }
-.gift .gt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.gift .gt b { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.gift .gt small { color: var(--lis-mut); font-size: 12.5px; white-space: nowrap; }
-.chip { flex: none; font-size: 12px; font-weight: 600; padding: 6px 11px; border-radius: 999px; background: var(--lis-acc); color: #fff; }
-:root[data-theme="dark"] .chip:not(.ok) { color: #22101A; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip:not(.ok) { color: #22101A; } }
-.chip.ok { background: var(--lis-ok-soft); color: var(--lis-ok); }
-
 /* ---------- pied de page ---------- */
 .foot { max-width: 1160px; margin: 0 auto; padding: 22px 16px 34px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; color: var(--muted); font-size: 14px; }
 .foot a { text-decoration: none; }
@@ -272,17 +215,12 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
   .proj .body { padding: 28px 22px 26px; }
   .proj .art { padding: 22px; border-left: 0 !important; }
   .cyc .art { border-top: 1px solid var(--cy-line); }
-  .lis .art { border-top: 1px solid var(--lis-line); padding-top: 60px; }
   .hero { padding: 40px 0 32px; }
   .fr { max-height: 300px; }
 }
 @media (max-width: 420px) {
   .cyc-stats b { font-size: 21px; }
   .cyc-stats div { padding: 11px 12px; }
-  /* cadeaux : l'étiquette passe sous le titre quand la place manque, alignée sur le texte */
-  .gift { flex-wrap: wrap; row-gap: 8px; }
-  .gift .gt { flex: 1 1 140px; }
-  .gift .chip { margin-left: 56px; }
   .foot a { padding: 6px 2px; }
   .gs-tiles .t { width: 96px; }
   .gs-map { width: 78%; margin-top: -48px; }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tomarea</title>
-<meta name="description" content="Tomarea : trois petits sites faits main. Résultats du cyclisme amateur, un jeu pour deviner les jeux vidéo, des listes de cadeaux partagées.">
+<meta name="description" content="Le domaine Tomarea : un outil d'analyse des résultats et engagements cyclistes, et un GeoGuessr version jeu vidéo.">
 <meta name="theme-color" content="#f4f3f8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121019" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -15,13 +15,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="styles.css?v=5">
-<script src="theme.js?v=5"></script>
+<link rel="stylesheet" href="styles.css?v=6">
+<script src="theme.js?v=6"></script>
 </head>
 <body>
 <header class="top">
   <a class="mark" href="/" aria-label="Tomarea, accueil">
-    <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="14" width="13" height="9" rx="4.5" fill="var(--c-cyc)"/><rect x="25.5" y="14" width="13" height="9" rx="2" fill="var(--c-gs)"/><rect x="39" y="14" width="13" height="9" rx="4.5" fill="var(--c-lis)"/><rect x="25.5" y="25" width="13" height="27" rx="4.5" fill="currentColor"/></svg>
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="14" width="13" height="9" rx="4.5" fill="var(--c-cyc)"/><rect x="25.5" y="14" width="13" height="9" rx="2" fill="var(--c-gs)"/><rect x="39" y="14" width="13" height="9" rx="4.5" fill="var(--c-sea)"/><rect x="25.5" y="25" width="13" height="27" rx="4.5" fill="currentColor"/></svg>
     <span>tomarea<i>.fr</i></span>
   </a>
   <button class="themebtn" id="theme" type="button" aria-label="Changer de thème">
@@ -32,9 +32,8 @@
 
 <main>
   <section class="hero">
-    <p class="kicker">Petits sites faits main</p>
-    <h1>Trois idées, <span class="u-cyc">un</span> <span class="u-gs">seul</span> <span class="u-lis">domaine</span>.</h1>
-    <p class="lead">Les résultats du cyclisme amateur, un jeu pour reconnaître les jeux vidéo, et des listes de cadeaux sans doublon. Chacun a sa propre adresse sur tomarea.fr.</p>
+    <h1>Le domaine <span class="u-tom">Tomarea</span></h1>
+    <p class="lead">Un aperçu de mes créations, allant d'un outil d'analyse des résultats et engagements cyclistes, en passant par un GeoGuessr version jeu vidéo.</p>
   </section>
 
   <div class="projects">
@@ -141,47 +140,6 @@
       </div>
     </a>
 
-    <!-- ============ Listom ============ -->
-    <a class="proj lis" href="https://listom.tomarea.fr">
-      <div class="body">
-        <div class="lis-logo">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="11" width="26" height="18" rx="4" fill="currentColor"/><rect x="1.5" y="8" width="29" height="6" rx="2.5" fill="currentColor"/><rect x="14" y="8" width="4" height="21" fill="#fff" opacity=".9"/><path d="M16 8c-2-4-7-6-8-3s4 3 8 3zm0 0c2-4 7-6 8-3s-4 3-8 3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
-          <span>Listom</span>
-        </div>
-        <h2>Des idées très <em>hotte</em>.</h2>
-        <p>Des listes de vœux partagées : la personne gâtée compose sa liste, ses proches réservent ce qu'ils offrent, et personne n'achète deux fois le même cadeau. La surprise reste entière.</p>
-        <ul class="tags">
-          <li>Noël</li><li>Anniversaire</li><li>Mariage</li><li>Sans doublon</li>
-        </ul>
-        <span class="go"><code>listom.tomarea.fr</code><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
-      </div>
-      <div class="art" aria-hidden="true">
-        <div class="lis-garland">
-          <svg viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 8 Q100 48 200 22 T400 14" fill="none" stroke="var(--lis-garland)" stroke-width="1.5"/></svg>
-          <i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i><i class="b5"></i>
-        </div>
-        <div class="lis-hero">
-          <svg viewBox="0 0 120 120">
-            <circle cx="60" cy="60" r="60" fill="var(--lis-soft)"/>
-            <circle cx="60" cy="76" r="30" fill="#F4C9A3"/>
-            <circle cx="43" cy="85" r="5.5" fill="#F29A9A" opacity=".7"/><circle cx="77" cy="85" r="5.5" fill="#F29A9A" opacity=".7"/>
-            <path d="M43 73q6-7 12 0M65 73q6-7 12 0" stroke="#2B2233" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-            <path d="M45 85q15 3.5 30 0q-2 16-15 16q-13 0-15-16z" fill="#7A1E2E"/>
-            <path d="M47 86q13 3 26 0v3.5q-13 2.3-26 0z" fill="#fff"/>
-            <path d="M53 97q7-4.5 14 0q-3.5 3.5-7 3.5q-3.5 0-7-3.5z" fill="#E06A7A"/>
-            <path d="M27 66q6-32 37-36q22-2 44-17q-7 24-16 39q2 7 0 14z" fill="#2F7D4A"/>
-            <path d="M28 64q32-9 65 2" stroke="#1F5C35" stroke-width="5.5" stroke-linecap="round" fill="none"/>
-            <path d="M71 51q17-32 43-41q-11 18-37 43z" fill="#D6336C"/>
-          </svg>
-        </div>
-        <div class="lis-gifts">
-          <div class="gift"><span class="ph" style="--t:var(--lis-t2)">📚</span><span class="gt"><b>Coffret de romans</b><small>24,90 €</small></span><span class="chip ok">Réservé par Léa</span></div>
-          <div class="gift"><span class="ph" style="--t:var(--lis-t4)">🎧</span><span class="gt"><b>Casque sans fil</b><small>79 €</small></span><span class="chip">Je l'offre</span></div>
-          <div class="gift"><span class="ph" style="--t:var(--lis-t3)">🪴</span><span class="gt"><b>Plante grimpante</b><small>18 €</small></span><span class="chip">Je l'offre</span></div>
-        </div>
-      </div>
-    </a>
-
   </div>
 </main>
 
@@ -191,10 +149,8 @@
   <a href="https://cyclisme.tomarea.fr">Cyclisme</a>
   <span class="dot">·</span>
   <a href="https://gamespotter.tomarea.fr">GameSpotter</a>
-  <span class="dot">·</span>
-  <a href="https://listom.tomarea.fr">Listom</a>
 </footer>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
