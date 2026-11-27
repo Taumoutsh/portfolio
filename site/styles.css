@@ -19,6 +19,8 @@
   --c-cyc: #3b82f6;
   --c-gs: #e3a425;
   --c-sea: #2aa79f;
+  /* dégradé de la marque : barre du T et soulignement du titre */
+  --grad: linear-gradient(90deg, var(--c-cyc), var(--c-gs) 50%, var(--c-sea));
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -83,7 +85,7 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 .hero { text-align: center; padding: 64px 0 44px; max-width: 760px; margin: 0 auto; }
 .hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(36px, 7vw, 64px); line-height: 1.02; letter-spacing: -.035em; margin: 0; text-wrap: balance; }
 .hero h1 span { background-repeat: no-repeat; background-size: 100% .16em; background-position: 0 92%; padding: 0 .02em; }
-.u-tom { background-image: linear-gradient(90deg, var(--c-cyc), var(--c-gs)); }
+.u-tom { background-image: var(--grad); }
 .lead { margin: 20px auto 0; max-width: 560px; color: var(--muted); font-size: 17px; text-wrap: pretty; }
 
 /* ---------- cartes de projet (structure commune) ---------- */
