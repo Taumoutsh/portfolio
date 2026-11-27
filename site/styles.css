@@ -123,7 +123,9 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 .cyc .body { font-family: "Inter", system-ui, sans-serif; }
 /* Comme l'en-tête du site : Rebelton en gras, texte en dégradé bleu → lavande avec un fin contour,
    logo aux trois traits (le fichier du site) à 0,75 × la taille du texte, centré sur la ligne. */
-.cyc-logo { display: flex; align-items: center; gap: .5em; font-size: clamp(22px, 3.4vw, 34px); }
+.cyc-logo { display: flex; align-items: center; gap: .5em; font-size: clamp(18px, 3.4vw, 34px); }
+/* sur téléphone, la taille suit la largeur pour que texte et icône tiennent sur une ligne dans la carte */
+@media (max-width: 860px) { .cyc-logo { font-size: min(30px, 5.8vw); } }
 .cyc-logo span {
   font-family: "Rebelton", "Inter", sans-serif; font-weight: 800; font-size: 1em; line-height: 1; height: 1em;
   white-space: nowrap; text-transform: uppercase;
@@ -138,7 +140,7 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 .cyc-stats div { border: 1px solid var(--cy-line); border-radius: 14px; padding: 12px 14px; background: var(--cy-panel); display: grid; grid-template-columns: auto 1fr; column-gap: 7px; align-items: center; }
 .cyc-stats svg { width: 15px; height: 15px; fill: none; stroke: var(--cy-acc); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .cyc-stats small { font-size: 12.5px; font-weight: 600; }
-.cyc-stats b { grid-column: 1 / -1; font-size: 26px; line-height: 1.1; margin-top: 4px; letter-spacing: -.02em; }
+.cyc-stats b { grid-column: 1 / -1; white-space: nowrap; font-size: 26px; line-height: 1.1; margin-top: 4px; letter-spacing: -.02em; }
 .cyc-stats em { grid-column: 1 / -1; font-style: normal; font-size: 12px; color: var(--cy-mut); }
 .cyc .go { color: var(--cy-acc); }
 .cyc .art { background: linear-gradient(180deg, rgba(2, 6, 23, .0), rgba(2, 6, 23, .22)); border-left: 1px solid var(--cy-line); }
@@ -251,7 +253,7 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 .gift .ph { flex: none; width: 44px; height: 44px; border-radius: 10px; background: var(--t); display: grid; place-items: center; font-size: 22px; }
 .gift .gt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .gift .gt b { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.gift .gt small { color: var(--lis-mut); font-size: 12.5px; }
+.gift .gt small { color: var(--lis-mut); font-size: 12.5px; white-space: nowrap; }
 .chip { flex: none; font-size: 12px; font-weight: 600; padding: 6px 11px; border-radius: 999px; background: var(--lis-acc); color: #fff; }
 :root[data-theme="dark"] .chip:not(.ok) { color: #22101A; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip:not(.ok) { color: #22101A; } }
@@ -275,11 +277,16 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
   .fr { max-height: 300px; }
 }
 @media (max-width: 420px) {
-  .cyc-stats b { font-size: 22px; }
+  .cyc-stats b { font-size: 21px; }
+  .cyc-stats div { padding: 11px 12px; }
+  /* cadeaux : l'étiquette passe sous le titre quand la place manque, alignée sur le texte */
+  .gift { flex-wrap: wrap; row-gap: 8px; }
+  .gift .gt { flex: 1 1 140px; }
+  .gift .chip { margin-left: 56px; }
+  .foot a { padding: 6px 2px; }
   .gs-tiles .t { width: 96px; }
   .gs-map { width: 78%; margin-top: -48px; }
   .cyc-bars div { grid-template-columns: minmax(0, 110px) 1fr 22px; }
-  .gift .chip { padding: 5px 9px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
