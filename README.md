@@ -38,6 +38,8 @@ Dans NPM, le **Proxy Host** `tomarea.fr` (et `www.tomarea.fr`) pointe aujourd'hu
 
 ## Modifier
 
+- Après une modification de `styles.css`, `app.js` ou `theme.js` : augmenter le numéro `?v=` de son lien dans `site/index.html` (ces fichiers sont gardés 7 jours en cache par Cloudflare et les navigateurs).
+
 - Textes et liens : `site/index.html`.
 - Couleurs de chaque carte : `site/styles.css`, sections `.cyc`, `.gs`, `.lis`.
 - La carte de France est une version allégée de celle de Cyclisme (simplemaps.com, usage commercial libre).
