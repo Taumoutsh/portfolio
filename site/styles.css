@@ -213,11 +213,30 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 @keyframes dash { 0%, 24% { opacity: 0; } 34%, 100% { opacity: 1; } }
 .pts { position: absolute; right: 10px; bottom: 8px; font: 700 15px "Chakra Petch", sans-serif; color: var(--g-acc); }
 
-/* ---------- pied de page ---------- */
-.foot { max-width: 1160px; margin: 0 auto; padding: 22px 16px 34px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; color: var(--muted); font-size: 14px; }
-.foot a { text-decoration: none; }
-.foot a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-.foot .dot { opacity: .5; }
+/* ---------- pied de page ----------
+ * Sur ordinateur : copyright à gauche, liens à droite. Sur téléphone : les liens d'abord, centrés,
+ * en boutons assez hauts pour le doigt, puis le copyright en dessous. Pastille de couleur de chaque site. */
+.foot {
+  max-width: 1160px; margin: 0 auto; padding: 20px 16px 32px; border-top: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; gap: 14px 20px;
+  color: var(--muted); font-size: 14px;
+}
+.foot-links { display: flex; gap: 8px; }
+.foot-links a {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px;
+  border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink); font-weight: 500;
+  background: color-mix(in srgb, var(--bg-2) 60%, transparent); transition: border-color .15s, background .15s;
+}
+.foot-links a::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--dot); flex: none; }
+.foot-links .fl-cyc { --dot: var(--c-cyc); }
+.foot-links .fl-gs { --dot: var(--c-gs); }
+.foot-links a:hover { border-color: color-mix(in srgb, var(--dot) 55%, var(--line)); background: color-mix(in srgb, var(--dot) 10%, transparent); }
+@media (max-width: 560px) {
+  .foot { flex-direction: column; justify-content: center; padding: 24px 16px 28px; gap: 16px; }
+  .foot-links { order: -1; width: 100%; }
+  .foot-links a { flex: 1; justify-content: center; min-height: 44px; }
+  .foot-copy { font-size: 13px; }
+}
 
 /* ---------- petits écrans ---------- */
 @media (max-width: 860px) {
@@ -232,7 +251,6 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 @media (max-width: 420px) {
   .cyc-stats b { font-size: 21px; }
   .cyc-stats div { padding: 11px 12px; }
-  .foot a { padding: 6px 2px; }
   .gs-tiles .t { width: 96px; }
   .gs-map { width: 78%; margin-top: -48px; }
   .cyc-bars div { grid-template-columns: minmax(0, 110px) 1fr 22px; }
