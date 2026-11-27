@@ -121,9 +121,16 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
   background: var(--cy-bg); color: var(--cy-ink);
 }
 .cyc .body { font-family: "Inter", system-ui, sans-serif; }
-.cyc-logo { display: flex; align-items: center; gap: 12px; color: var(--cy-acc); }
-.cyc-logo span { font-family: "Rebelton", "Inter", sans-serif; font-size: clamp(21px, 3.4vw, 36px); white-space: nowrap; text-transform: uppercase; letter-spacing: .04em; line-height: 1; }
-.cyc-logo svg { width: 34px; height: 26px; fill: var(--cy-acc); flex: none; }
+/* Comme l'en-tête du site : Rebelton en gras, texte en dégradé bleu → lavande avec un fin contour,
+   logo aux trois traits (le fichier du site) à 0,75 × la taille du texte, centré sur la ligne. */
+.cyc-logo { display: flex; align-items: center; gap: .5em; font-size: clamp(22px, 3.4vw, 34px); }
+.cyc-logo span {
+  font-family: "Rebelton", "Inter", sans-serif; font-weight: 800; font-size: 1em; line-height: 1; height: 1em;
+  white-space: nowrap; text-transform: uppercase;
+  background: linear-gradient(135deg, #93c5fd 0%, #a5b4fc 100%); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; -webkit-text-stroke: 1px #93c5fd;
+}
+.cyc-logo img { height: .75em; width: auto; display: block; flex: none; }
 .cyc h2 { font-family: "Inter", system-ui, sans-serif; font-weight: 700; }
 .cyc p { color: var(--cy-mut); }
 .cyc .tags li { background: rgba(59, 130, 246, .14); border: 1px solid var(--cy-line); color: #c7dcfb; }
