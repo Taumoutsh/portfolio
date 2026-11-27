@@ -19,8 +19,10 @@
   --c-cyc: #3b82f6;
   --c-gs: #e3a425;
   --c-sea: #2aa79f;
-  /* dégradé de la marque : barre du T et soulignement du titre */
-  --grad: linear-gradient(90deg, var(--c-cyc), var(--c-gs) 50%, var(--c-sea));
+  /* dégradé de la marque (barre du T, mot « Tomarea » du titre) : dominante bleue, comme Cyclisme,
+     du cyan au bleu puis à l'indigo ; plus soutenu en clair pour rester lisible sur le papier */
+  --b1: #0891b2; --b2: #2563eb; --b3: #4f46e5;
+  --grad: linear-gradient(90deg, var(--b1), var(--b2) 50%, var(--b3));
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -31,6 +33,8 @@
     --bg: #121019; --bg-2: #1a1724; --ink: #eeebf7; --muted: #a29db6; --line: #2c283a;
     --card-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 28px 56px -30px rgba(0, 0, 0, .8);
     --c-cyc: #60a5fa; --c-gs: #f4b740; --c-sea: #4cc9c0;
+    --b1: #38bdf8; --b2: #60a5fa; --b3: #a5b4fc;
+    --grad: linear-gradient(90deg, var(--b1), var(--b2) 50%, var(--b3));
     color-scheme: dark;
   }
 }
@@ -38,6 +42,8 @@
   --bg: #121019; --bg-2: #1a1724; --ink: #eeebf7; --muted: #a29db6; --line: #2c283a;
   --card-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 28px 56px -30px rgba(0, 0, 0, .8);
   --c-cyc: #60a5fa; --c-gs: #f4b740; --c-sea: #4cc9c0;
+  --b1: #38bdf8; --b2: #60a5fa; --b3: #a5b4fc;
+  --grad: linear-gradient(90deg, var(--b1), var(--b2) 50%, var(--b3));
   color-scheme: dark;
 }
 
@@ -84,8 +90,11 @@ a { color: inherit; }
 main { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 .hero { text-align: center; padding: 64px 0 44px; max-width: 760px; margin: 0 auto; }
 .hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(36px, 7vw, 64px); line-height: 1.02; letter-spacing: -.035em; margin: 0; text-wrap: balance; }
-.hero h1 span { background-repeat: no-repeat; background-size: 100% .16em; background-position: 0 92%; padding: 0 .02em; }
-.u-tom { background-image: var(--grad); }
+/* « Tomarea » : lettres remplies du dégradé (couleur unie si le navigateur ne sait pas découper le fond au texte) */
+.u-tom { color: var(--b2); }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .u-tom { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; padding: 0 .04em .06em 0; }
+}
 .lead { margin: 20px auto 0; max-width: 560px; color: var(--muted); font-size: 17px; text-wrap: pretty; }
 
 /* ---------- cartes de projet (structure commune) ---------- */
