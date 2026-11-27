@@ -1,0 +1,19 @@
+services:
+  tomarea:
+    build: .
+    image: tomarea:latest
+    container_name: tomarea
+    restart: unless-stopped
+    # Nginx Proxy Manager joint le conteneur par son nom : Forward Hostname « tomarea », port 6101.
+    expose:
+      - "6101"
+    networks:
+      - npm
+    # Aussi joignable depuis le serveur lui-même seulement (vérifications).
+    ports:
+      - "127.0.0.1:${TOMAREA_PORT:-6101}:6101"
+
+networks:
+  npm:
+    external: true
+    name: ${NPM_NETWORK:-npm_default}

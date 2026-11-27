@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tomarea</title>
+<meta name="description" content="Tomarea : trois petits sites faits main. Résultats du cyclisme amateur, un jeu pour deviner les jeux vidéo, des listes de cadeaux partagées.">
+<meta name="theme-color" content="#f4f3f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121019" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="/" aria-label="Tomarea, accueil">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="14" width="13" height="9" rx="4.5" fill="var(--c-cyc)"/><rect x="25.5" y="14" width="13" height="9" rx="2" fill="var(--c-gs)"/><rect x="39" y="14" width="13" height="9" rx="4.5" fill="var(--c-lis)"/><rect x="25.5" y="25" width="13" height="27" rx="4.5" fill="currentColor"/></svg>
+    <span>tomarea<i>.fr</i></span>
+  </a>
+  <button class="themebtn" id="theme" type="button" aria-label="Changer de thème">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+  </button>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="kicker">Petits sites faits main</p>
+    <h1>Trois idées, <span class="u-cyc">un</span> <span class="u-gs">seul</span> <span class="u-lis">domaine</span>.</h1>
+    <p class="lead">Les résultats du cyclisme amateur, un jeu pour reconnaître les jeux vidéo, et des listes de cadeaux sans doublon. Chacun a sa propre adresse sur tomarea.fr.</p>
+  </section>
+
+  <div class="projects">
+
+    <!-- ============ Cyclisme Tomarea ============ -->
+    <a class="proj cyc" href="https://cyclisme.tomarea.fr">
+      <div class="body">
+        <div class="cyc-logo">
+          <span>Cyclisme Tomarea</span>
+          <svg viewBox="0 0 34 26" aria-hidden="true"><rect x="0" y="1" width="34" height="5" rx="2.5"/><rect x="7" y="10.5" width="22" height="5" rx="2.5"/><rect x="3" y="20" width="31" height="5" rx="2.5"/></svg>
+        </div>
+        <h2>Les résultats du cyclisme amateur, coureur par coureur.</h2>
+        <p>Toutes les courses de la FFC, partout en France : l'historique de chaque coureur, sa courbe de résultats, les classements complets et les listes d'engagés des courses à venir.</p>
+        <ul class="tags">
+          <li>Profils de coureurs</li><li>Classements</li><li>Courses à venir</li><li>Équipes</li>
+        </ul>
+        <div class="cyc-stats">
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg><small>Archives</small><b>15 000+</b><em>courses</em></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17l4-8h6l2 8M9 6h3"/></svg><small>Peloton</small><b>79 000+</b><em>coureurs</em></div>
+        </div>
+        <span class="go"><code>cyclisme.tomarea.fr</code><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="art" aria-hidden="true">
+        <p class="cyc-over">Cette semaine</p>
+        <svg class="fr" viewBox="40 30 940 900">
+          <g class="regions"><path id="FRHDF" d="M624 154 625 175 613 185 613 210 603 209 602 212 589 216 590 225 595 229 588 231 585 241 590 243 578 259 560 244 557 236 533 238 523 237 506 228 502 230 491 225 486 228 471 227 468 223 469 219 473 221 469 206 472 198 469 197 467 184 470 180 467 179 471 171 467 160 448 143 457 129 466 131 458 123 459 116 463 114 459 110 463 97 460 82 461 65 470 58 519 44 524 56 523 67 536 79 542 82 547 76 557 74 563 82 565 99 571 102 578 99 586 103 592 121 595 116 611 116 618 125 623 125 618 137 622 137 624 144 619 149 624 154Z"/>
+            <path id="FRGES" d="M805 385 804 380 798 374 799 364 773 344 766 347 757 342 749 344 743 338 739 338 732 344 731 340 716 357 715 367 699 368 695 375 690 376 683 368 680 371 674 365 671 366 668 359 672 357 670 353 666 346 663 347 660 339 654 336 628 345 624 341 623 344 606 345 594 324 590 325 585 321 586 313 573 300 574 289 582 281 577 278 574 263 577 262 590 243 585 240 588 231 595 229 590 225 589 216 602 212 603 209 613 210 613 185 625 175 624 154 637 156 650 151 653 141 661 134 664 136 659 154 664 158 663 169 671 169 683 180 688 179 691 187 697 188 701 197 719 193 732 203 746 197 759 201 766 205 778 230 785 231 786 225 792 225 797 228 799 235 801 231 813 235 822 229 835 241 854 241 870 249 864 263 846 281 843 306 832 326 835 341 828 365 832 376 820 391 811 392 805 385Z"/>
+            <path id="FRPAC" d="M-83 -113 -79 -122 -73 -118 -77 -113 -83 -113Z"/>
+            <path id="FRARA" d="M773 597 763 603 751 597 748 607 754 608 756 620 735 623 732 629 725 630 722 638 713 639 710 647 713 652 701 653 703 658 699 658 701 663 711 666 715 672 714 682 710 679 704 684 695 677 683 675 683 668 662 674 655 666 651 667 651 670 641 666 637 670 634 665 626 670 614 667 603 630 589 623 588 619 578 624 572 612 559 619 555 618 547 639 544 627 533 615 524 622 516 637 505 637 500 641 495 634 496 627 490 610 495 608 493 604 500 594 499 588 508 578 509 572 516 574 518 571 516 557 519 547 511 536 524 522 519 500 502 482 508 475 525 470 522 461 525 458 547 449 561 458 575 456 578 461 587 453 594 465 594 471 609 478 611 490 603 495 604 501 610 504 629 504 636 494 648 496 650 493 655 503 660 504 670 474 682 474 692 479 704 496 713 489 717 495 726 495 738 482 743 488 740 498 732 501 732 508 741 507 752 498 748 492 753 484 768 479 782 482 781 489 786 496 782 508 788 510 787 515 791 515 798 526 793 532 784 535 784 545 794 552 795 563 806 572 800 589 794 590 787 597 780 594 773 597Z"/>
+            <path id="FRBFC" d="M805 385 794 385 796 389 788 398 796 396 798 400 776 428 762 435 761 451 742 467 743 470 738 482 727 495 717 495 712 489 702 496 692 479 682 474 670 474 660 504 655 503 650 493 648 496 636 494 629 504 610 504 604 501 603 495 611 490 609 478 594 471 594 465 587 453 578 461 575 456 561 458 551 451 553 426 547 406 541 400 544 389 540 380 547 378 538 361 548 357 548 347 556 338 550 326 544 324 545 320 550 314 551 305 570 304 573 300 586 313 585 321 590 325 594 324 605 344 623 344 624 341 628 345 654 336 660 339 663 347 666 346 670 353 672 357 668 359 671 367 674 366 680 371 683 368 690 376 695 375 699 368 715 367 717 356 731 340 732 344 740 337 749 345 757 343 768 347 774 344 799 364 798 375 804 380 805 385Z"/>
+            <path id="FROCC" d="M344 794 345 780 351 777 364 751 357 732 346 727 351 717 349 703 362 697 363 702 367 703 369 697 373 697 376 693 382 695 400 688 405 691 413 682 418 682 422 671 418 668 419 662 429 662 425 648 444 632 444 626 452 618 452 608 457 604 473 614 490 610 497 627 495 634 500 641 505 637 516 637 532 614 544 627 547 639 555 618 559 619 572 612 578 623 589 619 589 622 603 630 614 667 626 670 634 665 636 670 639 666 645 666 651 670 656 687 663 693 660 699 650 706 648 721 640 721 639 730 625 740 619 739 617 733 608 734 580 756 568 758 556 771 551 785 552 815 560 828 545 825 530 830 528 836 519 837 504 828 494 830 487 835 482 827 469 823 472 817 470 813 459 810 452 814 446 805 434 805 430 799 413 794 404 794 404 806 388 807 385 804 380 808 374 803 361 807 353 797 349 798 344 794ZM-3 11 -4 8 -1 7 -3 11Z"/>
+            <path id="FRPDL" d="M296 292 310 292 316 297 333 291 342 292 349 286 353 288 360 303 367 303 373 297 382 294 386 297 388 308 395 314 404 315 408 320 420 325 412 332 415 342 401 368 388 372 387 377 378 375 367 416 363 416 356 425 352 421 346 421 330 423 324 430 305 429 319 447 324 465 324 483 328 487 316 493 304 491 303 487 294 492 290 490 288 495 278 488 273 489 271 483 262 481 252 472 252 475 245 458 232 446 231 439 240 427 237 421 224 417 229 414 230 404 244 404 256 411 239 401 230 401 222 407 216 404 212 405 206 402 212 402 205 395 215 392 212 387 218 388 222 384 229 385 237 368 259 364 273 354 286 358 291 342 299 338 295 314 296 292Z"/>
+            <path id="FRBRE" d="M296 292 295 314 299 338 291 342 286 359 273 355 259 364 237 369 228 386 222 384 218 388 210 388 209 384 217 384 201 383 204 379 191 384 183 379 193 380 196 371 196 375 191 371 182 376 179 369 181 378 177 374 177 377 170 375 172 386 169 386 169 375 165 371 170 363 166 362 168 365 164 370 155 366 160 367 155 365 160 358 155 364 149 365 145 359 125 357 118 347 113 352 107 345 109 350 104 350 104 355 93 356 94 351 89 340 83 336 71 334 72 331 98 328 97 320 92 317 86 316 81 322 81 314 77 312 80 311 82 306 84 311 104 310 96 308 99 305 88 307 98 298 79 306 68 306 68 293 71 285 80 285 78 282 83 282 81 280 94 275 97 279 104 278 105 274 112 274 117 270 118 277 122 275 125 280 127 270 142 274 142 270 145 269 141 265 146 260 153 263 163 257 164 264 171 256 173 261 170 267 173 261 177 262 175 265 182 267 181 270 197 291 210 280 209 278 215 278 220 273 222 276 219 280 224 278 226 284 236 278 241 291 242 285 238 278 249 272 249 280 265 279 273 295 285 288 296 292Z"/>
+            <path id="FRNOR" d="M448 143 467 160 471 170 467 184 469 196 473 197 469 206 473 221 468 220 463 237 452 241 455 250 446 265 440 268 432 266 414 276 424 298 420 304 411 308 414 319 411 321 388 308 386 296 375 296 367 303 360 303 353 288 349 286 342 292 333 291 316 297 310 292 299 292 286 288 273 295 265 279 279 278 270 273 264 260 267 242 270 242 265 244 263 236 266 231 263 224 267 224 262 224 258 211 251 209 246 195 249 186 243 180 243 177 264 183 276 177 285 179 287 186 282 192 290 204 290 211 295 212 297 207 305 208 338 212 349 218 394 198 384 202 368 196 378 176 400 163 436 153 448 143Z"/>
+            <path id="FR20R" d="M944 877 945 888 941 896 938 895 942 899 933 910 934 915 926 913 925 907 916 906 907 900 908 894 915 889 899 885 907 879 904 877 908 872 905 869 896 872 894 867 904 859 893 851 895 849 892 845 901 841 892 833 899 828 902 816 907 817 908 813 923 809 927 803 935 803 938 808 942 786 941 780 949 781 947 810 953 817 955 839 954 854 945 867 944 877Z"/>
+            <path id="FRNAQ" d="M294 492 303 487 304 491 316 493 329 487 324 483 324 465 319 447 305 429 324 431 330 423 346 421 353 421 356 425 364 415 375 421 375 425 382 426 383 435 399 434 399 429 405 433 419 454 420 465 433 473 437 486 446 484 451 488 457 483 464 486 470 484 473 479 476 482 503 482 519 500 524 518 520 528 511 535 519 546 516 556 519 566 517 573 509 572 508 578 499 588 500 594 493 603 495 609 473 614 461 605 452 608 452 618 444 626 444 631 425 649 429 662 419 662 418 668 422 671 418 682 413 682 405 691 400 688 382 695 376 693 373 697 369 697 367 703 363 702 362 697 350 703 351 717 346 727 357 732 364 751 351 777 345 781 344 794 337 798 330 796 328 799 317 790 316 785 292 780 283 775 283 771 280 772 278 777 273 776 271 773 276 759 267 756 263 759 261 755 255 755 252 751 252 747 264 742 272 731 285 647 290 637 298 637 291 627 285 641 295 559 298 558 299 563 316 579 319 596 328 609 329 617 330 610 326 606 333 608 323 599 314 566 296 550 286 546 287 538 291 537 302 545 292 531 297 528 294 518 298 517 292 506 288 505 295 495 294 492ZM-3 11 -1 9 -3 6 -3 11ZM-66 -226 -67 -224 -77 -235 -80 -244 -69 -239 -66 -226ZM-20 -31 -23 -35 -16 -34 -4 -27 -20 -31Z"/>
+            <path id="FRCVL" d="M550 449 535 456 532 454 522 461 525 471 508 475 502 482 476 482 473 479 470 484 457 483 451 488 446 484 439 487 433 473 420 465 419 454 405 433 398 429 398 434 383 435 382 426 369 419 369 404 378 375 387 377 388 372 401 368 415 342 412 332 420 325 412 321 411 308 420 304 424 298 414 276 432 266 440 268 445 266 455 250 462 268 461 274 471 286 474 294 482 297 487 308 485 312 499 307 503 310 506 308 512 309 519 319 516 327 529 327 536 323 537 326 544 324 550 326 556 338 548 347 548 357 538 363 547 378 540 381 545 389 541 399 547 406 553 426 551 449Z"/>
+            <path id="FRIDF" d="M468 223 471 227 480 229 491 225 502 230 506 228 523 237 533 238 557 236 560 244 578 259 573 267 577 278 582 281 574 289 571 304 551 305 550 314 544 324 516 327 519 319 511 309 503 310 500 307 485 312 487 308 482 297 473 294 471 286 461 274 460 259 452 241 463 237 468 223Z"/></g>
+          <g class="bubbles">
+            <g style="--d:.0s"><circle cx="300" cy="391" r="34"/><text x="300" y="391">16</text></g>
+            <g style="--d:.3s"><circle cx="654" cy="567" r="32"/><text x="654" y="567">13</text></g>
+            <g style="--d:.6s"><circle cx="175" cy="318" r="30"/><text x="175" y="318">10</text></g>
+            <g style="--d:.9s"><circle cx="702" cy="265" r="29"/><text x="702" y="265">9</text></g>
+            <g style="--d:1.2s"><circle cx="349" cy="234" r="27"/><text x="349" y="234">6</text></g>
+            <g style="--d:1.5s"><circle cx="536" cy="158" r="26"/><text x="536" y="158">5</text></g>
+            <g style="--d:1.8s"><circle cx="372" cy="600" r="25"/><text x="372" y="600">4</text></g>
+            <g style="--d:2.1s"><circle cx="487" cy="720" r="24"/><text x="487" y="720">3</text></g>
+            <g style="--d:2.4s"><circle cx="770" cy="705" r="24"/><text x="770" y="705">3</text></g>
+          </g>
+        </svg>
+        <div class="cyc-bars">
+          <div><span>Pays de la Loire</span><i style="--w:100%"></i><b>16</b></div>
+          <div><span>Auvergne-Rhône-Alpes</span><i style="--w:81%"></i><b>13</b></div>
+          <div><span>Bretagne</span><i style="--w:62%"></i><b>10</b></div>
+        </div>
+      </div>
+    </a>
+
+    <!-- ============ GameSpotter ============ -->
+    <a class="proj gs" href="https://gamespotter.tomarea.fr">
+      <div class="body">
+        <div class="gs-logo">GAME<span>SPOTTER</span></div>
+        <h2>Devine le jeu vidéo, puis place-toi sur sa carte.</h2>
+        <p>Une vue tirée d'un jeu s'affiche, en capture ou à 360°. Trouve son nom, puis pose ton repère là où elle a été prise. Seul, ou entre amis avec un code de partie.</p>
+        <ul class="tags">
+          <li>1 700 vues</li><li>160 jeux</li><li>Multijoueur</li><li>Salons publics</li>
+        </ul>
+        <div class="gs-tiles">
+          <span class="t solo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="4"/><path d="M4.5 21c0-5 3.3-8.2 7.5-8.2s7.5 3.2 7.5 8.2z"/></svg><b>Seul</b></span>
+          <span class="t group"><svg viewBox="0 0 32 24" aria-hidden="true"><circle cx="7" cy="9" r="3.2" opacity=".55"/><circle cx="25" cy="9" r="3.2" opacity=".55"/><path d="M1 21c0-4 2.6-6.6 6-6.6s6 2.6 6 6.6zM19 21c0-4 2.6-6.6 6-6.6s6 2.6 6 6.6z" opacity=".55"/><circle cx="16" cy="7" r="4"/><path d="M8.5 22c0-5 3.3-8.2 7.5-8.2s7.5 3.2 7.5 8.2z"/></svg><b>En groupe</b></span>
+        </div>
+        <span class="go"><code>gamespotter.tomarea.fr</code><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="gs-hud">
+          <span>Manche <b>3/10</b></span><span class="time">1:24</span><span class="boost"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span>Score <b>4 180</b></span>
+        </div>
+        <div class="gs-view">
+          <svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="gsSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3c4f"/><stop offset=".55" stop-color="#e59a52"/><stop offset="1" stop-color="#f4c77a"/></linearGradient>
+              <linearGradient id="gsSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6f78"/><stop offset="1" stop-color="#0d2430"/></linearGradient>
+            </defs>
+            <rect width="400" height="230" fill="url(#gsSky)"/>
+            <circle cx="290" cy="128" r="26" fill="#ffe0a3" opacity=".9"/>
+            <path d="M0 150 60 96 104 128 158 70 214 132 250 112 300 146 352 104 400 138V230H0z" fill="#3a3f5c" opacity=".75"/>
+            <path d="M0 170 40 150 90 164 150 140 210 168 270 152 330 172 400 158V230H0z" fill="#1f2b3e"/>
+            <rect y="178" width="400" height="52" fill="url(#gsSea)"/>
+            <path d="M86 178V120l6-8 6 8v58z" fill="#121a26"/><path d="M80 124h24l-12-18z" fill="#121a26"/>
+            <circle cx="92" cy="128" r="2.4" fill="#ffd075"/>
+          </svg>
+          <span class="v360">360°</span>
+        </div>
+        <div class="gs-map">
+          <svg viewBox="0 0 220 130">
+            <path d="M18 34c22-18 58-24 84-14 18 7 26 2 44-6 26-10 54 2 60 26 6 22-6 36-4 52 2 16-16 30-40 28-20-2-30 6-52 6-30 0-44-10-62-10-26 0-38-14-36-34 2-20 0-38 6-48z" fill="#22384a" stroke="#2f4a60" stroke-width="1.5"/>
+            <path d="M40 60c20-6 40 6 62 0s40-10 60 2M50 90c24-4 44 4 70 0s34-6 54 0" fill="none" stroke="rgba(140,190,215,.18)" stroke-width="1.2"/>
+            <path class="dash" d="M66 52 132 78" stroke="#f4b740" stroke-width="2" stroke-dasharray="4 4"/>
+            <circle cx="132" cy="78" r="7" fill="#4cc9c0" stroke="#fff" stroke-width="2"/>
+            <circle class="pin" cx="66" cy="52" r="7" fill="#f4b740" stroke="#fff" stroke-width="2"/>
+          </svg>
+          <span class="pts">+ 912</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- ============ Listom ============ -->
+    <a class="proj lis" href="https://listom.tomarea.fr">
+      <div class="body">
+        <div class="lis-logo">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="11" width="26" height="18" rx="4" fill="currentColor"/><rect x="1.5" y="8" width="29" height="6" rx="2.5" fill="currentColor"/><rect x="14" y="8" width="4" height="21" fill="#fff" opacity=".9"/><path d="M16 8c-2-4-7-6-8-3s4 3 8 3zm0 0c2-4 7-6 8-3s-4 3-8 3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+          <span>Listom</span>
+        </div>
+        <h2>Des idées très <em>hotte</em>.</h2>
+        <p>Des listes de vœux partagées : la personne gâtée compose sa liste, ses proches réservent ce qu'ils offrent, et personne n'achète deux fois le même cadeau. La surprise reste entière.</p>
+        <ul class="tags">
+          <li>Noël</li><li>Anniversaire</li><li>Mariage</li><li>Sans doublon</li>
+        </ul>
+        <span class="go"><code>listom.tomarea.fr</code><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="lis-garland">
+          <svg viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 8 Q100 48 200 22 T400 14" fill="none" stroke="var(--lis-garland)" stroke-width="1.5"/></svg>
+          <i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i><i class="b5"></i>
+        </div>
+        <div class="lis-hero">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="60" fill="var(--lis-soft)"/>
+            <circle cx="60" cy="76" r="30" fill="#F4C9A3"/>
+            <circle cx="43" cy="85" r="5.5" fill="#F29A9A" opacity=".7"/><circle cx="77" cy="85" r="5.5" fill="#F29A9A" opacity=".7"/>
+            <path d="M43 73q6-7 12 0M65 73q6-7 12 0" stroke="#2B2233" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+            <path d="M45 85q15 3.5 30 0q-2 16-15 16q-13 0-15-16z" fill="#7A1E2E"/>
+            <path d="M47 86q13 3 26 0v3.5q-13 2.3-26 0z" fill="#fff"/>
+            <path d="M53 97q7-4.5 14 0q-3.5 3.5-7 3.5q-3.5 0-7-3.5z" fill="#E06A7A"/>
+            <path d="M27 66q6-32 37-36q22-2 44-17q-7 24-16 39q2 7 0 14z" fill="#2F7D4A"/>
+            <path d="M28 64q32-9 65 2" stroke="#1F5C35" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+            <path d="M71 51q17-32 43-41q-11 18-37 43z" fill="#D6336C"/>
+          </svg>
+        </div>
+        <div class="lis-gifts">
+          <div class="gift"><span class="ph" style="--t:var(--lis-t2)">📚</span><span class="gt"><b>Coffret de romans</b><small>24,90 €</small></span><span class="chip ok">Réservé par Léa</span></div>
+          <div class="gift"><span class="ph" style="--t:var(--lis-t4)">🎧</span><span class="gt"><b>Casque sans fil</b><small>79 €</small></span><span class="chip">Je l'offre</span></div>
+          <div class="gift"><span class="ph" style="--t:var(--lis-t3)">🪴</span><span class="gt"><b>Plante grimpante</b><small>18 €</small></span><span class="chip">Je l'offre</span></div>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <span>© <span id="year">2026</span> Tomarea</span>
+  <span class="dot">·</span>
+  <a href="https://cyclisme.tomarea.fr">Cyclisme</a>
+  <span class="dot">·</span>
+  <a href="https://gamespotter.tomarea.fr">GameSpotter</a>
+  <span class="dot">·</span>
+  <a href="https://listom.tomarea.fr">Listom</a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
