@@ -1,5 +1,9 @@
 # Tomarea : page statique servie par nginx, sans étape de construction.
-FROM nginx:1.27-alpine
+# Branche « stable » de nginx (suivie, contrairement à une version figée comme 1.27-alpine,
+# arrêtée en avril 2025 avec un OpenSSL vulnérable). Reconstruire avec --pull pour la reprendre.
+FROM nginx:stable-alpine
+# Correctifs de sécurité d'Alpine parus depuis la dernière image nginx.
+RUN apk upgrade --no-cache
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY site/ /usr/share/nginx/html/
 # lancé par l'image nginx au démarrage : écrit contact.json depuis CONTACT_EMAIL
